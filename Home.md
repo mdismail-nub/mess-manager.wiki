@@ -1,42 +1,53 @@
-# Mess Manager
+<div align="center">
 
-A desktop Mess Management System built with **C++ and Qt**.
+# 🏠 Mess Manager
 
-## Overview
+### Desktop Mess Management System
 
-Mess Manager is a desktop application designed to simplify the management of shared mess operations, including members, meals, expenses, individual ledgers, bill calculation, and monthly reports.
+**C++ · Qt · SQLite · CMake**
 
-The project is being developed as a collaborative university project by a team of five Computer Science students.
+<br>
 
-## Core Modules
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
 
-- Authentication
-- Member Management
-- Meal Management
-- Expense Management
-- Individual Ledger
-- Bill Calculation
-- Dashboard
-- Monthly Reports
-- Database Management
+<br>
 
-## Technology Stack
+![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Version-MVP%20v1.0-blue?style=flat-square)
+![Platform](https://img.shields.io/badge/Platform-Desktop-lightgrey?style=flat-square)
 
-- **Language:** C++
-- **GUI Framework:** Qt
-- **Database:** SQLite
-- **Build System:** CMake
-- **Version Control:** Git & GitHub
+</div>
 
-## Architecture
+---
 
-The application follows a layered architecture:
+## 📖 About This Documentation
+
+Welcome to the official technical documentation of **Mess Manager**.
+
+This Wiki contains the project's architecture, database design, development workflow, module specifications, coding standards, testing strategy, and team responsibilities.
+
+It serves as the central technical reference for everyone working on the project.
+
+---
+
+## 🚀 Project Overview
+
+**Mess Manager** is a desktop application built with **C++ and Qt** for managing the operations of a shared mess.
+
+The system brings essential mess-management activities into a single application:
 
 ```text
-Qt GUI
+Members
    ↓
-Service Layer
+Meals
    ↓
-Repository Layer
+Expenses
    ↓
-SQLite Database
+Ledger
+   ↓
+Bill Calculation
+   ↓
+Reports
